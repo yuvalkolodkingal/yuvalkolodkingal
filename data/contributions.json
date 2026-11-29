@@ -1,43 +1,8 @@
 {
  "username": "yuvalkolodkingal",
- "generated": "2026-11-28",
- "total": 1585,
+ "generated": "2026-11-29",
+ "total": 1597,
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-24",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-25",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-26",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-27",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-28",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-11-30",
    "count": 0,
@@ -1855,14 +1820,19 @@
   },
   {
    "date": "2026-11-28",
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
+  },
+  {
+   "date": "2026-11-29",
+   "count": 11,
+   "level": 1
   }
  ],
  "stats": {
-  "current_streak": 112,
-  "longest_streak": 112,
-  "active_days": 159,
+  "current_streak": 114,
+  "longest_streak": 114,
+  "active_days": 161,
   "best_day": "2026-10-09",
   "best_day_count": 163,
   "monthly": {
@@ -1878,7 +1848,7 @@
    "2026-08": 226,
    "2026-09": 101,
    "2026-10": 801,
-   "2026-11": 79
+   "2026-11": 91
   }
  }
 }
