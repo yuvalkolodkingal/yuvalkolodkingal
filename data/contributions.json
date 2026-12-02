@@ -1,7 +1,7 @@
 {
  "username": "yuvalkolodkingal",
- "generated": "2026-11-30",
- "total": 1600,
+ "generated": "2026-12-02",
+ "total": 1602,
  "days": [
   {
    "date": "2025-11-30",
@@ -1830,12 +1830,22 @@
   },
   {
    "date": "2026-11-30",
-   "count": 2,
+   "count": 4,
    "level": 1
+  },
+  {
+   "date": "2026-12-01",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-02",
+   "count": 0,
+   "level": 0
   }
  ],
  "stats": {
-  "current_streak": 115,
+  "current_streak": 0,
   "longest_streak": 115,
   "active_days": 162,
   "best_day": "2026-10-09",
@@ -1853,7 +1863,8 @@
    "2026-08": 226,
    "2026-09": 101,
    "2026-10": 801,
-   "2026-11": 94
+   "2026-11": 96,
+   "2026-12": 0
   }
  }
 }
